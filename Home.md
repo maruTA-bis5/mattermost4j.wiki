@@ -4,7 +4,7 @@ Welcome to the mattermost4j wiki!
 
 See below list.
 
-|Mattermost Server|Mattermost4j minimum requirement|
+|Mattermost Server|Mattermost4j _minimum_ requirement|
 |---|---|
 |5.7.x(latest)|0.3.0|
 |5.6.x|0.3.0|
