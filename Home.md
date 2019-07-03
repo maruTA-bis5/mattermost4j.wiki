@@ -4,12 +4,12 @@ Welcome to the mattermost4j wiki!
 
 See below list.
 
-|Mattermost Server|Mattermost4j _minimum_ requirement|Final tested version|Note|
+|Mattermost Server|Mattermost4j _minimum_ requirement|Last tested version|Note|
 |---|---|---|---|
 |5.13.x(upcoming)|||
 |5.12.x(latest)|0.14.0|master|
 |5.11.x|0.12.0|master|
-|5.10.x|0.12.0|master|
+|5.10.x|0.12.0|0.14.0|
 |5.9.x(ESR)|0.11.0|master|
 |5.8.x|0.8.0|0.12.0|
 |5.7.x|0.3.0|0.11.0|
