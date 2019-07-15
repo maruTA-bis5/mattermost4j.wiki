@@ -15,7 +15,7 @@ See below list.
 |5.7.x|0.3.0|0.11.0|
 |5.6.x|0.3.0|0.10.1|
 |5.5.x|0.0.1|0.7.1|
-|4.10.x(ESR)|0.0.1|master|ESR End of Support at 2019-07-15. Mattemost4j also EoS.|
+|4.10.x(ESR)|0.0.1|0.15.0|ESR End of Support at 2019-07-15. Mattemost4j also EoS.|
 
 - We always test with latest, one previous, two previous, and esr version server in ci process
 - If you are using Mattermost4j 0.7.0 or later, you can also use non-compatible version combination by use [MattermostClientBuilder#ignoreUnknownProperties()](https://static.javadoc.io/net.bis5.mattermost4j/mattermost4j-core/0.7.1/net/bis5/mattermost/client4/MattermostClient.MattermostClientBuilder.html#ignoreUnknownProperties--) (example: 5.8.0 server + Mattermost4j 0.7.0)
