@@ -6,7 +6,7 @@ See below list.
 
 |Mattermost Server|Mattermost4j _minimum_ requirement|Last tested version|Note|
 |---|---|---|---|
-|5.16.0(upcoming)|-|-|
+|5.16.x(upcoming)|0.17.0(upcoming)|-|
 |5.15.x(latest)|0.16.0|master|
 |5.14.x|0.16.0|master|
 |5.13.x|0.15.0|master|
