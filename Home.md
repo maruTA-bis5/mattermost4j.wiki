@@ -6,8 +6,8 @@ See below list.
 
 |Mattermost Server|Mattermost4j _minimum_ requirement|Last tested version|Note|
 |---|---|---|---|
-|5.19.x(upcoming)|0.19.0|
-|5.18.x(latest)|0.19.0|master
+|5.19.x(latest, ESR)|0.19.0|
+|5.18.x|0.19.0|master|
 |5.17.x|0.18.0|master|
 |5.16.x|0.17.0|0.19.0|
 |5.15.x|0.16.0|0.18.0|
@@ -16,7 +16,7 @@ See below list.
 |5.12.x|0.14.0|0.16.0|
 |5.11.x|0.12.0|0.15.0|
 |5.10.x|0.12.0|0.14.0|
-|5.9.x(ESR)|0.11.0|master|
+|5.9.x(ESR)|0.11.0|master|End of Support at 2020-04-15|
 |5.8.x|0.8.0|0.12.0|
 |5.7.x|0.3.0|0.11.0|
 |5.6.x|0.3.0|0.10.1|
