@@ -6,9 +6,10 @@ See the below list.
 
 |Mattermost Server|Mattermost4j _minimum_ requirement|Last tested version|Note|
 |---|---|---|---|
+|5.23.x|0.22.0(upcoming)|master|
 |5.22.x|0.21.0|master|
 |5.21.x|0.20.0|master|
-|5.20.x|0.20.0|master|
+|5.20.x|0.20.0|0.21.0|
 |5.19.x(ESR)|0.19.0|master|End of Support at 2020-10-15. see [Mattermost docs](https://docs.mattermost.com/administration/extended-support-release.html)|
 |5.18.x|0.19.0|0.20.0|
 |5.17.x|0.18.0|0.19.0|
