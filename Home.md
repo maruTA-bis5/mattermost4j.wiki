@@ -6,10 +6,11 @@ See the below list.
 
 |Mattermost Server|Mattermost4j _minimum_ requirement|Last tested version|Note|
 |---|---|---|---|
+|6.3.x|0,24.0|||
 |6.2.x|0.24.0|master||
 |6.1.x|0.24.0|master||
-|6.0.x|0.24.0|master||
-|5.39.x|0.24.0|master||
+|6.0.x|0.24.0|0.24.0||
+|5.39.x|0.24.0|0.24.0||
 |5.38.x|N/A|N/A|You need use with `ignoreUnknownProperties`|
 |5.37.x (Current ESR)|0.24.0|master||
 |5.23 ~ 5.36|0.22.0|N/A|You need use with `ignoreUnknownProperties`|
